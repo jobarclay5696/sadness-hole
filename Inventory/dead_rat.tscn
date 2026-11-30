@@ -27,7 +27,7 @@ emission = Color(1, 1, 1, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_vxx4r"]
 size = Vector3(1.1064453, 1.0549316, 1)
 
-[node name="DeadRat" type="RigidBody3D" unique_id=1940880077]
+[node name="Collectable" type="RigidBody3D" unique_id=1940880077]
 collision_layer = 2
 collision_mask = 3
 script = ExtResource("1_vxx4r")

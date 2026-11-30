@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dba08yy0wbnve"]
+
+[ext_resource type="PackedScene" uid="uid://c3w17mewby11t" path="res://models/layerOneAsset/Scrap_1.blend" id="1_q33gy"]
+
+[node name="Scrap_1" unique_id=119615548 instance=ExtResource("1_q33gy")]

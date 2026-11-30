@@ -1,0 +1,483 @@
+[gd_resource type="ArrayMesh" format=4 uid="uid://dh57080j1abat"]
+
+[ext_resource type="Texture2D" uid="uid://c1uoe8xcqv6il" path="res://models/layerOneAsset/textures/tiled_plane_DefaultMaterial_BaseColor.jpg" id="1_3apdp"]
+[ext_resource type="Texture2D" uid="uid://ccpo1iawmekp7" path="res://models/layerOneAsset/textures/tiled_plane_DefaultMaterial_Roughness.jpg" id="2_uiu2a"]
+[ext_resource type="Texture2D" uid="uid://bg4f5qm0ow0ct" path="res://models/layerOneAsset/textures/tiled_plane_DefaultMaterial_Normal.jpg" id="3_idyo7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_45w4k"]
+resource_name = "Light iron"
+cull_mode = 2
+albedo_texture = ExtResource("1_3apdp")
+metallic = 1.0
+metallic_texture = ExtResource("2_uiu2a")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_uiu2a")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_scale = 0.3
+normal_texture = ExtResource("3_idyo7")
+metadata/extras = {
+"asset_data": {
+"access": "free",
+"accessLabel": "Free",
+"addonVersion": "3.3.2",
+"assetBaseId": "859a68fa-921c-4804-9eaf-13cf44e55946",
+"assetType": "material",
+"author": {
+"aboutMe": "",
+"aboutMeUrl": "https://www.artstation.com/rous_kristall",
+"avatar128": "/avatar-redirect/fff36896-b294-4862-81bf-bc90768e876f/128/",
+"firstName": "Rous",
+"fullName": "Rous Kristall",
+"gravatarHash": "1f11fedec5ee30a50a8870eecc8a3796",
+"id": "245077",
+"lastName": "Kristall",
+"socialNetworks": [{
+"socialNetwork": {
+"icon": "<i class=\"fab fa-artstation\" title=\"ArtStation\"></i><span class=\"sr-only\">ArtStation</span>",
+"name": "ArtStation",
+"order": 5.0
+},
+"url": "https://www.artstation.com/rous_kristall"
+}, {
+"socialNetwork": {
+"icon": "<i class=\"fab fa-youtube\" title=\"YouTube\"></i><span class=\"sr-only\">YouTube</span>",
+"name": "YouTube",
+"order": 1.0
+},
+"url": "https://www.youtube.com/@Subdivisors"
+}]
+},
+"available_resolutions": [512.0, 1024.0, 2048.0],
+"basePrice": "",
+"canDownload": true,
+"canDownloadError": true,
+"category": "metal",
+"created": "2023-02-20T01:29:27.823203+01:00",
+"description": "Light, wet metal, perfect for old metallic propses",
+"dictParameters": {
+"addons": true,
+"condition": "new",
+"engine": "cycles",
+"imageAltTextGen4v": "PBR wet metal texture for 3D Blender models, ideal for creating realistic aged metal surfaces.",
+"imageCaptionInterrogator": "a close up of a black ball with a white background, jerma985 in fortnite, made of liquid metal and marble, profile picture 1024px, grey tarnished robes, cute! c4d, centered position, or black, an ai generated image, black car, game assets, left align content",
+"joinBlenderkitDiscounts": true,
+"materialStyle": "realistic",
+"megapixels": 12.0,
+"nodeCount": 12.0,
+"pbrType": "metallic",
+"platforms": ["windows-x64", "macos-arm64", "linux-x64", "macos-x64", "windows-arm64"],
+"procedural": false,
+"purePbr": true,
+"sexualizedContent": false,
+"shaders": ["principled"],
+"textureCount": 3.0,
+"textureResolutionMax": 2048.0,
+"textureResolutionMin": 2048.0,
+"textureSizeMeters": 1.0,
+"uv": true
+},
+"displayName": "Metal",
+"downloaded": 0.0,
+"files": [{
+"created": "2023-03-07T18:51:06.357819+01:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/68b3e0ae-e767-4faa-9ad9-7806e64fe5ca/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "blend",
+"fileUploadSize": 13668334.0,
+"filename": "assets/e5a409e817b04dd38ab502ec4f258db4/files/blend_4a108814-0817-4b6c-a0b4-a8724ea07d5f.blend",
+"modified": "2023-03-23T03:51:08.269662+01:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2023-03-13T09:49:17.988118+01:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/4a819f1f-d3c5-4a73-b66a-4491b15d69e4/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_0_5K",
+"fileUploadSize": 181978.0,
+"filename": "assets/e5a409e817b04dd38ab502ec4f258db4/files/resolution_0_5K_bb2bde0d-894c-4bd2-a5f3-4f691b74d6c1.blend",
+"modified": "2023-03-23T03:51:08.500564+01:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2023-03-13T09:49:15.997698+01:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/d2f7f365-5812-470d-8127-c7558d2caa0f/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_1K",
+"fileUploadSize": 586634.0,
+"filename": "assets/e5a409e817b04dd38ab502ec4f258db4/files/resolution_1K_f6386f06-21c7-417e-b0e3-68c10d40d80a.blend",
+"modified": "2023-03-23T03:51:08.742170+01:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2023-03-13T09:49:13.645628+01:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/7f4220cb-144f-4847-8208-b80ff9fc2135/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_2K",
+"fileUploadSize": 2381957.0,
+"file_name": "/Users/owkaufman6566/blenderkit_data/materials/light-iron_e5a409e8-17b0-4dd3-8ab5-02ec4f258db4/light-iron_2K_b6cbe83d-2263-4e82-8d18-dea019c75731.blend",
+"filename": "assets/e5a409e817b04dd38ab502ec4f258db4/files/resolution_2K_b6cbe83d-2263-4e82-8d18-dea019c75731.blend",
+"modified": "2023-03-23T03:51:09.126304+01:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": "https://assets.blenderkit.com/assets/e5a409e817b04dd38ab502ec4f258db4/files/resolution_2K_b6cbe83d-2263-4e82-8d18-dea019c75731.blend?verify=1791403166-JAqNevWagr8MqVJxVd2LldBDJtIb2ISmdgifvK%2B0BrU%3D"
+}, {
+"created": "2023-02-20T01:29:44.218951+01:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/a113a3ec-860e-4e6f-9a91-769ae2a4adea/",
+"fileThumbnail": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.96x96_q85_crop-%2C.png",
+"fileThumbnailLarge": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png",
+"fileType": "thumbnail",
+"fileUploadSize": 6993536.0,
+"filename": "assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png",
+"modified": "2025-12-22T19:23:49.747714+01:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png",
+"thumbnailLargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png.webp?webp_generated=1766473678",
+"thumbnailMiddleUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+"thumbnailMiddleUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"thumbnailSmallUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png",
+"thumbnailSmallUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"url": ""
+}],
+"filesSize": 23254.0,
+"id": "e5a409e8-17b0-4dd3-8ab5-02ec4f258db4",
+"isForSale": false,
+"isFree": true,
+"isPrivate": false,
+"lastAnimatedThumbnailUpload": null,
+"lastBlendUpload": "2023-03-07T17:51:06.357819+00:00",
+"lastGltfGodotUpload": null,
+"lastGltfUpload": null,
+"lastPhotoThumbnailUpload": null,
+"lastResolutionUpload": "2023-03-13T08:49:17.988118+00:00",
+"lastThumbnailUpload": "2023-02-20T00:29:44.218951+00:00",
+"lastUserInteraction": "2023-03-07T18:51:08.651276+01:00",
+"lastVideoUpload": null,
+"lastZipFileUpload": "",
+"last_upload": "2023-03-07T17:51:06.357819+00:00",
+"license": "royalty_free",
+"max_resolution": 2048.0,
+"name": "Light iron",
+"pk": 48058.0,
+"ratingsAverage": {
+"bookmarks": 0.9646061814556331,
+"quality": 10.0,
+"virtualPrice": null,
+"workingHours": 1.0
+},
+"ratingsCount": {
+"bookmarks": 2006.0,
+"quality": 11.0,
+"virtualPrice": 0.0,
+"workingHours": 16.0
+},
+"ratingsMedian": {
+"bookmarks": 1.0,
+"quality": 10.0,
+"virtualPrice": null,
+"workingHours": 1.0
+},
+"ratingsSum": {
+"bookmarks": 1935.0,
+"quality": 110.0,
+"score": 100.0,
+"virtualPrice": null,
+"workingHours": 31.600000005960464
+},
+"resolution": "resolution_2K",
+"score": 100.0,
+"showMarketingLabels": true,
+"sourceAppName": "blender",
+"sourceAppVersion": "3.4.1",
+"tags": ["light", "white", "metal", "iron", "wet", "gray", "old", "dots"],
+"texture_size_meters": 1.0,
+"thumbnail": "thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png.webp",
+"thumbnailLargeUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png",
+"thumbnailLargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png",
+"thumbnailLargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png.webp?webp_generated=1766473678",
+"thumbnailLargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"thumbnailMiddleUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+"thumbnailMiddleUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85.png",
+"thumbnailMiddleUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85.png.webp?webp_generated=1766473678",
+"thumbnailMiddleUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"thumbnailSmallUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png",
+"thumbnailSmallUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85.png",
+"thumbnailSmallUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85.png.webp?webp_generated=1766473678",
+"thumbnailSmallUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"thumbnailXlargeUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85_crop-%2C.png",
+"thumbnailXlargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85.png",
+"thumbnailXlargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85.png.webp?webp_generated=1766473678",
+"thumbnailXlargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85_crop-%2C.png.webp?webp_generated=1766473678",
+"thumbnail_small": "thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png.webp",
+"tooltip_data": {
+"aname": "Metal",
+"author_text": "by Rous Kristall",
+"base_price_bg_color": [0.7, 0.7, 0.7, 0.6],
+"base_price_color": [1.0, 1.0, 1.0, 0.9],
+"base_price_text": "",
+"quality": "10",
+"user_price_bg_color": [0.7, 0.7, 0.7, 0.6],
+"user_price_color": [1.0, 1.0, 1.0, 0.9],
+"user_price_text": ""
+},
+"url": "https://www.blendkit.com/api/v1/assets/e5a409e8-17b0-4dd3-8ab5-02ec4f258db4/",
+"verificationStatus": "validated",
+"versionNumber": 1.0,
+"videoLink": "",
+"webpGeneratedTimestamp": 1766473678.0
+},
+"asset_data.001": {
+"addonVersion": "3.3.2",
+"adult": 0.0,
+"assetBaseId": "859a68fa-921c-4804-9eaf-13cf44e55946",
+"assetType": "material",
+"author": {
+"aboutMe": "",
+"aboutMeUrl": "https://www.artstation.com/rous_kristall",
+"avatar128": "/avatar-redirect/fff36896-b294-4862-81bf-bc90768e876f/128/",
+"firstName": "Rous",
+"gravatarHash": "1f11fedec5ee30a50a8870eecc8a3796",
+"gravatarImg": "C:\\Users\\Rous\\AppData\\Local\\Temp\\bkit_temp\\bkit_g/245077.jpg",
+"id": "245077",
+"lastName": "Kristall",
+"tooltip": "Rous Kristall
+
+"
+},
+"available_resolutions": [],
+"canDownload": 1.0,
+"canDownloadError": 1.0,
+"category": "metal",
+"created": "2023-02-20T01:29:27.823203+01:00",
+"description": "Light, wet metal, perfect for old metallic propses",
+"dictParameters": {
+"animated": 0.0,
+"engine": "cycles",
+"materialStyle": "realistic",
+"megapixels": 12.0,
+"nodeCount": 12.0,
+"pbrType": "metallic",
+"procedural": 0.0,
+"purePbr": 1.0,
+"shaders": ["principled"],
+"textureCount": 3.0,
+"textureResolutionMax": 2048.0,
+"textureResolutionMin": 2048.0,
+"textureSizeMeters": 1.0,
+"uv": 1.0
+},
+"displayName": "Light iron",
+"downloaded": 0.0,
+"files": [{
+"downloadUrl": "https://www.blenderkit.com/api/v1/downloads/181177/",
+"fileThumbnail": null,
+"fileThumbnailLarge": null,
+"fileType": "blend",
+"file_name": "blend_839ad5c2-d135-4771-87a1-7a1b1e5bb24c.blend",
+"url": "https://public.blenderkit.com/public-assets/assets/e5a409e817b04dd38ab502ec4f258db4/files/blend_839ad5c2-d135-4771-87a1-7a1b1e5bb24c.blend"
+}, {
+"downloadUrl": "https://www.blenderkit.com/api/v1/downloads/178109/",
+"fileThumbnail": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.96x96_q85_crop-%2C.png",
+"fileThumbnailLarge": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png",
+"fileType": "thumbnail"
+}],
+"filesSize": 13668782.0,
+"id": "e5a409e8-17b0-4dd3-8ab5-02ec4f258db4",
+"isFree": 1.0,
+"isPrivate": 0.0,
+"license": "royalty_free",
+"max_resolution": 0.0,
+"name": "Light iron",
+"ratingsAverage": {
+"bookmarks": null,
+"competition-2022-votes": null,
+"complexity": null,
+"complexityAdmin": null,
+"quality": 10.0,
+"virtualPrice": null,
+"virtualPriceAdmin": null,
+"workingHours": 3.0
+},
+"ratingsCount": {
+"bookmarks": 0.0,
+"competition-2022-votes": 0.0,
+"complexity": 0.0,
+"complexityAdmin": 0.0,
+"quality": 1.0,
+"virtualPrice": 0.0,
+"virtualPriceAdmin": 0.0,
+"workingHours": 1.0
+},
+"ratingsMedian": {
+"bookmarks": null,
+"competition-2022-votes": null,
+"complexity": null,
+"complexityAdmin": null,
+"quality": 10.0,
+"virtualPrice": null,
+"virtualPriceAdmin": null,
+"workingHours": 3.0
+},
+"ratingsSum": {
+"bookmarks": null,
+"competition-2022-votes": null,
+"complexity": null,
+"complexityAdmin": null,
+"quality": 10.0,
+"virtualPrice": null,
+"virtualPriceAdmin": null,
+"workingHours": 3.0
+},
+"resolution": "blend",
+"score": 300.0,
+"showMarketingLabels": 1.0,
+"sourceAppName": "blender",
+"sourceAppVersion": "3.4.1",
+"tags": ["light", "white", "metal", "iron", "wet", "gray", "old", "dots"],
+"texture_size_meters": 1.0,
+"thumbnail": "thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+"thumbnailLargeUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png",
+"thumbnailLargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png",
+"thumbnailLargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85.png.webp?webp_generated=1678158054",
+"thumbnailLargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.1024x1024_q85_crop-%2C.png.webp?webp_generated=1678158054",
+"thumbnailMiddleUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png",
+"thumbnailMiddleUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85.png",
+"thumbnailMiddleUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85.png.webp?webp_generated=1678158054",
+"thumbnailMiddleUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.512x512_q85_crop-%2C.png.webp?webp_generated=1678158054",
+"thumbnailSmallUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png",
+"thumbnailSmallUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85.png",
+"thumbnailSmallUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85.png.webp?webp_generated=1678158054",
+"thumbnailSmallUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png.webp?webp_generated=1678158054",
+"thumbnailXlargeUrl": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85_crop-%2C.png",
+"thumbnailXlargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85.png",
+"thumbnailXlargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85.png.webp?webp_generated=1678158054",
+"thumbnailXlargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/e5a409e817b04dd38ab502ec4f258db4/files/thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.2048x2048_q85_crop-%2C.png.webp?webp_generated=1678158054",
+"thumbnail_small": "thumbnail_d406bb41-66b4-4526-93af-ea48b5944d07.png.256x256_q85_crop-%2C.png",
+"tooltip_data": {
+"aname": "Light iron",
+"author_text": "by Rous Kristall",
+"quality": "10"
+},
+"url": "https://www.blenderkit.com/api/v1/assets/e5a409e8-17b0-4dd3-8ab5-02ec4f258db4/",
+"verificationStatus": "on_hold",
+"versionNumber": 1.0,
+"webpGeneratedTimestamp": 1678158054.0
+},
+"blenderkit": {
+"asset_base_id": "859a68fa-921c-4804-9eaf-13cf44e55946",
+"category": 18.0,
+"description": "Light, wet metal, perfect for old metallic propses",
+"has_thumbnail": 1.0,
+"id": "e5a409e8-17b0-4dd3-8ab5-02ec4f258db4",
+"is_free": 1.0,
+"is_private": 1.0,
+"is_procedural": 0.0,
+"name": "Light iron",
+"name_changed": 1.0,
+"name_old": "Light iron",
+"node_count": 12.0,
+"pbr": 1.0,
+"report": "",
+"shaders": "principled, ",
+"tags": "light,white,metal,iron,wet,gray,old,dots",
+"texture_count": 3.0,
+"texture_resolution_max": 2048.0,
+"texture_resolution_min": 2048.0,
+"thumbnail": "C:\\Users\\Rous\\Desktop\\projects\\blender_kit\\now\\easy materials\\metal 1\\textures\\light\\r.png",
+"thumbnail_generating_state": "",
+"total_megapixels": 12.0,
+"upload_state": "Starting upload. Please don't close Blender until upload finishes",
+"uploading": 0.0,
+"uv": 1.0
+},
+"blenderkit.001": {
+"asset_base_id": "859a68fa-921c-4804-9eaf-13cf44e55946",
+"category": 18.0,
+"description": "Light, wet metal, perfect for old metallic propses",
+"has_thumbnail": 1.0,
+"id": "e5a409e8-17b0-4dd3-8ab5-02ec4f258db4",
+"is_free": 1.0,
+"is_private": 1.0,
+"is_procedural": 0.0,
+"name": "Light iron",
+"name_changed": 1.0,
+"name_old": "Light iron",
+"node_count": 12.0,
+"pbr": 1.0,
+"report": "",
+"shaders": "principled, ",
+"tags": "light, white, metal, iron, wet, gray, old, dots",
+"texture_count": 3.0,
+"texture_resolution_max": 2048.0,
+"texture_resolution_min": 2048.0,
+"thumbnail": "C:\\Users\\Rous\\Desktop\\projects\\blender_kit\\now\\easy materials\\metal 1\\textures\\light\\r.png",
+"thumbnail_generating_state": "",
+"total_megapixels": 12.0,
+"upload_state": "Starting upload. Please don't close Blender until upload finishes",
+"uploading": 0.0,
+"uv": 1.0,
+"verification_status": 2.0
+}
+}
+metadata/_gltf_primary_texture_coord = 1
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0xcyp"]
+_surfaces = [{
+"aabb": AABB(-1.0079094, -1, -8.333111, 2.6452212, 2.0467386, 18.620808),
+"format": 34359742465,
+"index_count": 318,
+"index_data": PackedByteArray("JAAlACYAJwAkACYAJwAmAAAADgAkACcAKAAAACYAKQAnAAAAKAApAAAAKQAqACcAKgAOACcAKwApACgADAAqACkAKwAMACkACgArACgABAAoACYACgAoAAQABAAmACUAKwAKAAsACwAKAAQADAArACwAKwALACwADAAsAC0ADAAtACoALAALAA8ALQAuACoAKgAuAA4ALQAsAC8ALAAPAC8ALQANAC4ALQAvAA0ADQAQAC4ADQAvABAALgARAA4ALgAQABEADgARACQALwAPABIALwASABAADwALAAkADwAJABIACwAEAAkABwAJAAQABAAGAAcACAAHAAYACQAHAAgABAACAAYAAgAEACUACAAGAAUABQAGAAIACQAIACAAIAAIAAUAJQADAAIABQACAAMAJQAwAAMAIAAFACEAIAABAAkAAQAgACEAMAAlAAEAJAABACUAAQAhADAAEQABACQAAQAfAAkACQAfAB4AAQAdAB8AHgAfAB0ACQAeABIAHgAdABwAEgAeABwAGwAdAAEAGwAcAB0AEgAcABsAEQAbAAEAGwAYABIAEQAYABsAEgAYABQAEgAUABAAEAATABEAEAAUABMAEQATABoAEQAaABgAFAAVABMAGgAZABgAGAAXABQAFAAXABUAGAAZABcAEwAVABYAEwAWABoAFQAXABYAGgAWABkAFgAXABkABQAxACEAIQAxADIAIQAyADAABQAzADEAAwAzAAUAMQAiADIAMAA0AAMAAwA0ADMAMAAyADQANAA1ADMAMwAjADEAMQAjACIAMwA1ACMAMgAiADYAMgA2ADQAIwA2ACIANAA2ADUAIwA1ADYA"),
+"lods": [0.4821918, PackedByteArray("AAABAAIAAgABAAMABAAAAAIABQACAAMABAACAAYABQAGAAIABAAGAAcACAAHAAYACAAGAAUABwAJAAQACQAHAAgABAAKAAAACwAKAAQACwAEAAkADAAKAAsADAAAAAoADAALAA0ADAANAAAADQAOAAAADQALAA8ADwALAAkADQAQAA4ADQAPABAADgARAAAADgAQABEAEQABAAAADwASABAADwAJABIAEAATABEAEAAUABMAEgAUABAAFAAVABMAEwAVABYAFAAXABUAFQAXABYAGAAXABQAEgAYABQAFgAXABkAGAAZABcAEwAWABoAGgAWABkAGgAZABgAEQATABoAEQAaABgAEQAYABsAGwAYABIAEQAbAAEAEgAcABsAGwAcAB0AGwAdAAEAEgAeABwAHgAdABwACQAeABIAHgAfAB0ACQAfAB4AAQAdAB8AAQAfAAkAIAABAAkACQAIACAAIAAIAAUAAQAgACEAIAAFACEAIQAiAAEAAQAiAAMAAwAiAAUAIQAjACIAIwAFACIABQAjACEA")],
+"name": "Light iron",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 55,
+"vertex_data": PackedByteArray("AACAvwAAgD8AAIC/AAAAAAAAgD8AAIA/LQOBvy0DgT9EcPM/Jwn9vm+Lgj84NfY/AACAvwAAAAAAAIA/8LANv8LcBT/DVxtALQOBv1kGAj9EcPM/LQOBv1CWATxEcPM/uqEUv77/jTyQN4hA/doUvixpmjz+trZAAACAvwAAgL8AAIA/AAAAAAAAgL8AAIA/AACAvwAAgL8AAIC/AACAPwAAgL8AAIC/AACAPwAAgD8AAIC/AACAPwAAgL8AAIA/AACAPwAAAAAAAACAAACAPwAAgD8AAACAAACAPwAAAAAAAIA/AACAP2BSZTxPhCRAXRuvP1fxBT9sVAXB5Em/P19SZTxPhCRA5Em/PyT1dz9FnCHAbpPRP0ZHUT/xglXA7GxbPzy5TD5yTalAhy6QP3sI/T5pmiRBAACAPyT1dz9FnCHAAACAPwAAgD8AAIA/DJuBPwybgT8UCipA74VNPAybgT8UCipADJuBP/KFTTwUCipAngIIvhKWAD0IvOtAYvQcvlQ02zwPk9NAHGPGvcLxAD97wIZAUFdFvHolgD+4TbJAY8IOvoU1AT/YQMxAAAAAAAAAgD8AAACAAACAvwAAgD8AAIA/AACAvwAAgD8AAACAAAAAAAAAgD8AAIC/AACAvwAAAAAAAACAAACAvwAAAAAAAIC/AAAAAAAAAAAAAIC/AACAvwAAgL8AAACAAAAAAAAAgL8AAACAAAAAAAAAgL8AAIC/AACAPwAAAAAAAIC/AACAPwAAgL8AAACAgHJ/O33Sfz+v/yRAmHn8vVh5/z4mz6RAQASGOxrSfj8G3IpAMHcRvwHdCz/IrjBAyLz5vho/hT/s80BAlpgVv9pVDT8skn9Ayv8Av4f7hT+o64dA")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "Scrap_1_Cube"
+_surfaces = [{
+"aabb": AABB(-1.0079094, -1, -8.333111, 2.6452212, 2.0467386, 18.620808),
+"attribute_data": PackedByteArray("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"),
+"format": 34359742519,
+"index_count": 318,
+"index_data": PackedByteArray("dQB2AHcAdQB4AHYAeQB1AHcAeQB3AAAABgB1AHkABgAFAHUABQB4AHUABQB6AHgADAAKAAUABQAKAAsAewB8AH0AfAB7AAMAfAADAAIAfgAmAH8AfgCAACYAgQB+AH8AgQB/AIIAJwB+AIEAJwCDAH4AgwCAAH4AgwAlAIAAhAAkAIUAhAAiACQAhgCEAIUAhgCFACMAIACEAIYAIACHAIQAhwAiAIQAhwAhACIADQAOAA8ADwAOABAAiAASAIkAiACKABIAiwCIAIkAiwCJABMAFACIAIsAFACMAIgAjACKAIgAjAARAIoAjQCOABcAjQAVAI4AGACNABcAGAAXAI8AjwAXAJAAjwCQABkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEABwAIAAEABwAJAAgANAA1ADYANAA3ADUAOACRADoAkQA4ADsAkQA7ADwAKQAoAJIAKAApACoAKAAqACsAQABBAEIAQQBAAJMAQQCTAJQARgBHAEgARgBJAEcASgBLAEwASgBNAEsATgCVAFAATgCWAJUAlwBPAJgAlwCZAE8AQwCaAJsAQwCcAJoAnQCeAJ8AnQCgAJ4AUQChAFMAUQCiAKEAVACjAFIAVACkAKMApQCmAKcApQAEAKYAqACpAKoAqACrAKkArABEAK0ArABFAEQAVQBWAFcAVQBYAFYAFgAeAK4AFgAfAB4AWQBaAFsAWQBcAFoAOQA+AD8AOQA9AD4AXQBeAF8AXQBgAF4AGgAcAB0AGgAbABwAYQBiAGMAYwBiAGQAZQBmAGcAZwBmAGgAaQBqAGsAaQBsAGoAbQBuAG8AbQBwAG4AcQByAHMAcQB0AHIA"),
+"lods": [0.4821918, PackedByteArray("AAABAAIAAgABAAMAAQAEAAMABQABAAAABgAFAAAABQAHAAEABwAIAAEABwAJAAgABQAKAAsADAAKAAUADQAOAA8ADwAOABAAEQASABMAFAARABMAFQAWABcAGAAVABcAGAAXABkAGQAXABoAGgAbABwAGgAcAB0AFgAeAB0AFgAfAB4AIAAhACIAIAAiACMAIwAiACQAJQAmACcAKAAnACYAKAAmACkAKAApACoAKAAqACsALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOQA4ADsAOQA7ADwAOQA9AD4AOQA+AD8AQABBAEIAQQBAAEMAQwBEAEEAQwBFAEQARgBHAEgARgBJAEcASgBLAEwASgBNAEsATgBPAFAAUQBSAFMAVABTAFIAVQBWAFcAVQBYAFYAWQBaAFsAWQBcAFoAXQBeAF8AXQBgAF4AYQBiAGMAYwBiAGQAZQBmAGcAZwBmAGgAaQBqAGsAaQBsAGoAbQBuAG8AbQBwAG4AcQByAHMAcQB0AHIA")],
+"material": SubResource("StandardMaterial3D_45w4k"),
+"name": "Light iron",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 175,
+"vertex_data": PackedByteArray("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MHcRvwHdCz/IrjBAMHcRvwHdCz/IrjBAmHn8vVh5/z4mz6RAlpgVv9pVDT8skn9AQASGOxrSfj8G3IpAgHJ/O33Sfz+v/yRAmHn8vVh5/z4mz6RAgHJ/O33Sfz+v/yRAyLz5vho/hT/s80BAJwn9vm+Lgj84NfY/QASGOxrSfj8G3IpAMHcRvwHdCz/IrjBAyLz5vho/hT/s80BAyv8Av4f7hT+o64dAlpgVv9pVDT8skn9AQASGOxrSfj8G3IpAyv8Av4f7hT+o64dAyLz5vho/hT/s80BAyLz5vho/hT/s80BAlpgVv9pVDT8skn9AMHcRvwHdCz/IrjBAyv8Av4f7hT+o64dAmHn8vVh5/z4mz6RAQASGOxrSfj8G3IpAAACAPwAAgD8AAIA//3///////7/2gP//////v56Cwf6y/l6/noLB/r3+QL8qjDb0LfQWuv9///////+//3///////7/2gP//////v/aA//////+/9oD//////7//f///////v/9///////+//3///////7+fMA6xrv++f58wDrHh/65/nzAOseH/rn+fMA6x4f+uf/////////8//////////z//////////P/////////8/////f/////////aAAACD/////3//////////f/////////9//////2HtjW38/+X/Ye2Nbfz/5f9h7Y1t/f8YgGHtjW32/xeA///2gAAAg/////aAAACD//9/AAD///8//38AAP///z//fwAA////P/9/AAD///8//38AAP///z8AAP9///8AAAAA/3///wAAAAD/f///AAAAAB2B//9wfwAAHYH//44AAAAdgf//cH8AAB2B/v9wf51KnUr/v/9fnUqdSv+//1+dSp1K/7//X51KnUr///8/CrT0SxHQBh0KtPRLEdAGHQq09Ev///8/CrT0SxHQBh35XJagKtBywflclqAr0G/B+VyWoF3M98f5XJagLMZvuuN8KQTc/JFBxoG4AjT+Gj/jfCkE3PyRQeN8KQTc/JFB43wpBNz8kUHGgbgCNP4aP8aBuAI0/ho/xoG4AjT+Gj/l8k909v84/+XyT3Tl/8SA5fJPdPb/xYAy6Sdq6v9p/5fmDGj+/xr/l+YMaP7/Gv/IOzmn1QSrcMg7OaecAB1xyDs5p1EOrG/IOzmn0AQyDaBGOrp7wMTfoEY6unXAv9+gRjq6fb8C36BGOrpqwX/gEXIjD/PxHEcGclEO/PEBRxFyIw/S8QZHag+MkO3/pgDeMDOc+wOYcmoPjJBU/7AA3jAznNMBrHI2tDa0/7//nza0NrT/v/+fNrQ2tP///z82tDa0/7//n+oTPpMAAJp/6hM+kwAAmn/qEz6TAACaf+oTPpMAAJp/60r9xp7JqtvrSv3Gx8fB2utK/cajx7La60r9xjLKG9yVSgg3////P5VKCDeRN4jalUoIN5E3iNqVSgg3kTeI2mi/oMFOwXSgaL+gwTrBf6Bov6DBOsF/oGi/oME6wX+g6k2oym7LQNnqTajK88z62epNqMpczVHa6k2oyljLONkwlAAA////PzCUAAD///8/MJQAAP///z8wlAAA////P3O8ID05w5whc7wgPTnDnCFzvCA9OcOcIXO8ID05w5wh/3///////7//f///////v/9///////+//3///////7//f///////v/9///////+/noLB/r3+Wr+egsH+u/5ev56Cwf66/l6/AAD/f///AAAAAP9///8AAAAA/3///wAAAAD/f///AAAAAP9///8AAAAA/3///wAA/38AAP///z//fwAA////P/9/AAD///8//38AAP///z//////////P/////////8//////////z//////////P/////////8/////f/////////9//////////3//////////f//////jfCkE3PyRQQAAHYH//3B/5fJPdIH/Mv/l8k90zv/DgBFyIw/f8QZHEXIjD/bxK0cGclEO/PEBRwZyUQ788QFHBnJRDvzxAUcy6Sdq5v9o/zLpJ2rA/4yAMuknaov/YP8Tiqb2mPZMuxOKpvaZ9ky7E4qm9pb2TLsTiqb2mfZLu2oPjJD4/6UAag+MkMX/Xn/eMDOcdAHlDN4wM5w9ArQMKow29C30FroqjDb0LfQWuiqMNvQt9Ba6XBLck/7/Hn9cEtyT/v8ef1wS3JP+/x5/XBLck/7/Hn+X5gxo/v8a/5fmDGj+/xr////2gAAAg/8=")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_0xcyp")
