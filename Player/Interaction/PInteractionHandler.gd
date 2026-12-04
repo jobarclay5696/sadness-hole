@@ -1,5 +1,5 @@
 extends Area3D
-
+#I do not know how this works but it does DO NOT TOUCH ANYTHING
 signal OnItemPickedUp(item)
 
 @export var ItemTypes : Array[ItemData] = []

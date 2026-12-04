@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://csw70ce86vrg1"]
+
+[ext_resource type="Script" uid="uid://cib2j5finbsju" path="res://Inventory/item_tooltip.gd" id="1_kkdoe"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_i3shv"]
+font_size = 15
+
+[sub_resource type="LabelSettings" id="LabelSettings_jffny"]
+font_size = 10
+
+[node name="ItemTooltip" type="PanelContainer" unique_id=1567433378 node_paths=PackedStringArray("NameLabel", "DescriptionLabel", "ValueLabel")]
+offset_top = 36.0
+offset_right = 300.0
+offset_bottom = 236.0
+mouse_filter = 2
+script = ExtResource("1_kkdoe")
+NameLabel = NodePath("MarginContainer/VBoxContainer/NameLabel")
+DescriptionLabel = NodePath("MarginContainer/VBoxContainer/DescriptionLabel")
+ValueLabel = NodePath("MarginContainer/VBoxContainer/ValueLabel")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=82471540]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1240064622]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1941478575]
+layout_mode = 2
+text = "TITLE"
+label_settings = SubResource("LabelSettings_i3shv")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1960830735]
+layout_mode = 2
+text = "Description"
+label_settings = SubResource("LabelSettings_jffny")
+vertical_alignment = 1
+
+[node name="ValueLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=2104202662]
+layout_mode = 2
+text = "Value"
+label_settings = SubResource("LabelSettings_jffny")
+vertical_alignment = 1

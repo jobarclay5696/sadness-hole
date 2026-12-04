@@ -24,7 +24,7 @@ func PickupItem(item : ItemData):
 			slot.FillSlot(item)
 			break
 
-func _process(delta):
+func _process(_delta):
 	if Input.is_action_just_pressed("inventory"):
 		visible = !visible
 		if visible:

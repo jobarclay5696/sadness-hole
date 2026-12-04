@@ -2,16 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://cd5xmx41ytmmf" path="res://models/cavemart.blend" id="1_nxogm"]
 [ext_resource type="PackedScene" uid="uid://cxp3uenrd87tw" path="res://crawler carl.tscn" id="1_ulcgi"]
-[ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://scrapo.tscn" id="2_5c1cw"]
 [ext_resource type="Script" uid="uid://dfvdri2i4216q" path="res://shop-area.gd" id="3_5juve"]
 [ext_resource type="PackedScene" uid="uid://tum2an57us6" path="res://models/layerOneAsset/cave1 -col.blend" id="3_3253y"]
 [ext_resource type="PackedScene" uid="uid://bqtwqmpj16mrm" path="res://models/layerOneAsset/Hard_Drive.blend" id="4_u3cyc"]
 [ext_resource type="Script" uid="uid://crgofcx7bgq05" path="res://models/layerOneAsset/pickup.gd" id="5_m7jmp"]
 [ext_resource type="Script" uid="uid://dbhltj56a6nq5" path="res://init_pickup.gd" id="6_y2354"]
-[ext_resource type="PackedScene" uid="uid://blgw1ix4nlcey" path="res://h_u_m_e.tscn" id="7_xlvrw"]
-[ext_resource type="Script" uid="uid://brbto4ju52wpr" path="res://hardcodepickup.gd" id="8_xlvrw"]
 [ext_resource type="Script" uid="uid://ktcixtj4dooe" path="res://node-shop.gd" id="9_5juve"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
+[ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3253y"]
 energy_multiplier = 0.0
@@ -48,6 +46,21 @@ volumetric_fog_sky_affect = 0.66
 
 [node name="cavemart" parent="." unique_id=2086272035 instance=ExtResource("1_nxogm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.001278, -0.27636722, -15.994923)
+
+[node name="AreaLight3D" type="AreaLight3D" parent="cavemart" unique_id=147103121]
+transform = Transform3D(1, 0, 0, 0, 0.049070388, 0.99879533, 0, -0.99879533, 0.049070388, -0.47000504, 4.07088, 0.63623714)
+light_energy = 11.139
+light_specular = 0.0
+area_attenuation = 0.0
+area_size = Vector2(10, 10)
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="cavemart" unique_id=1181139339]
+transform = Transform3D(1, 0, 0, 0, 0.014728859, -0.9998915, 0, 0.9998915, 0.014728859, -0.47000504, 0.23740771, 0.63623714)
+light_color = Color(0.3547663, 0.45548278, 0.6093827, 1)
+light_energy = 11.139
+light_specular = 0.0
+area_attenuation = 0.0
+area_size = Vector2(10, 10)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2009740425]
 environment = SubResource("Environment_u3cyc")
@@ -96,22 +109,11 @@ size = Vector3(1, 6, 17)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 17.5)
 size = Vector3(21, 6, 1)
 
-[node name="Collectable" parent="CSGBox3D" unique_id=544349164 instance=ExtResource("2_5c1cw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3208394, 1.3268673, -6.7573614)
-
 [node name="crawler carl" parent="." unique_id=1522524984 instance=ExtResource("1_ulcgi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8857675, 1.1380415, -2.9423685)
 
 [node name="cave1 -col" parent="." unique_id=2073940436 instance=ExtResource("3_3253y")]
 transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 1.0364903, -1.9273217, -22.164595)
-
-[node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=147103121]
-transform = Transform3D(1, 0, 0, 0, 0.049070388, 0.99879533, 0, -0.99879533, 0.049070388, -16.471283, 3.405006, -12.218264)
-light_color = Color(0.9999997, 0.9660699, 0.7898423, 1)
-light_energy = 11.139
-light_specular = 0.0
-area_attenuation = 0.0
-area_size = Vector2(10, 10)
 
 [node name="Hard_Drive" parent="." unique_id=1810925023 instance=ExtResource("4_u3cyc")]
 transform = Transform3D(-1.0677447e-08, 0, 0.24427153, 0, 0.24427153, 0, -0.24427153, 0, -1.0677447e-08, -16.37381, 1.2016834, -18.764986)
@@ -125,23 +127,6 @@ transform = Transform3D(6.25, 0, 0, 0, 6.25, 0, 0, 0, 6.25, 0, 0, 0)
 shape = SubResource("BoxShape3D_u3cyc")
 
 [node name="Label3D" type="Label3D" parent="Hard_Drive/Area3D" unique_id=963606787]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6320472, 0)
-pixel_size = 0.015
-billboard = 1
-text = "[E] Collect"
-
-[node name="H_U_M_E2" parent="." unique_id=190023044 instance=ExtResource("7_xlvrw")]
-transform = Transform3D(0.8648772, -0.3140312, -0.39162683, 0.49794504, 0.635456, 0.59012395, 0.063544296, -0.7053935, 0.70596194, -5.240061, 1.6130493, -6.9320908)
-
-[node name="Area3D" type="Area3D" parent="H_U_M_E2" unique_id=501101404]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.419107, -3.9685178, -66.557846)
-script = ExtResource("8_xlvrw")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="H_U_M_E2/Area3D" unique_id=1272270289]
-transform = Transform3D(6.25, 0, 0, 0, 6.25, 0, 0, 0, 6.25, 0, 0, 0)
-shape = SubResource("BoxShape3D_u3cyc")
-
-[node name="Label3D" type="Label3D" parent="H_U_M_E2/Area3D" unique_id=1024883866]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6320472, 0)
 pixel_size = 0.015
 billboard = 1
@@ -168,7 +153,17 @@ font_size = 16
 [node name="Collectable" parent="." unique_id=1940880077 instance=ExtResource("12_5c1cw")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6093469, 0.45786804, -6.435871)
 
+[node name="Collectable2" parent="." unique_id=544349164 instance=ExtResource("12_akxrc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5901556, 1.2070394, -8.954621)
+
+[node name="Collectable3" parent="." unique_id=2018124939 instance=ExtResource("12_akxrc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1537776, 0.2681704, -5.817293)
+
+[node name="Collectable4" parent="." unique_id=1197673371 instance=ExtResource("12_akxrc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10198593, 0.26817086, -9.812876)
+
+[node name="Collectable5" parent="." unique_id=276149395 instance=ExtResource("12_akxrc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09904627, -2.4875562, -28.547615)
+
 [connection signal="body_entered" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_entered"]
 [connection signal="body_exited" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_exited"]
-[connection signal="body_entered" from="H_U_M_E2/Area3D" to="H_U_M_E2/Area3D" method="_on_body_entered"]
-[connection signal="body_exited" from="H_U_M_E2/Area3D" to="H_U_M_E2/Area3D" method="_on_body_exited"]

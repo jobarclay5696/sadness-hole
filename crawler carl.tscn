@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://rxasuwrgncoh" path="res://Inventory/Screenshot 2026-11-06 at 1.20.26 PM.png" id="4_ygxgu"]
 [ext_resource type="Script" uid="uid://oofcesyv651n" path="res://Inventory/InvHandler.gd" id="5_ygxgu"]
 [ext_resource type="Texture2D" uid="uid://coi2oy5rv6ttq" path="res://Screenshot 2026-11-30 at 1.21.50 PM.png" id="6_878c0"]
-[ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://scrapo.tscn" id="7_0kvy3"]
+[ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="7_0kvy3"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
 
@@ -19,6 +19,8 @@ script = ExtResource("3_6t7r3")
 ItemName = "TestCube"
 Icon = ExtResource("4_ygxgu")
 ItemModelPrefab = ExtResource("4_6t7r3")
+Value = 10000
+Description = "cut yourself"
 metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
 [sub_resource type="Resource" id="Resource_66uam"]
@@ -26,6 +28,14 @@ script = ExtResource("3_6t7r3")
 ItemName = "Scrap"
 Icon = ExtResource("6_878c0")
 ItemModelPrefab = ExtResource("7_0kvy3")
+Value = 5
+Description = "Don't cut yourself"
+metadata/_custom_type_script = "uid://dh5ejxifpu271"
+
+[sub_resource type="Resource" id="Resource_878c0"]
+script = ExtResource("3_6t7r3")
+ItemName = "Hard Drive"
+Description = "Water damaged.. You could probably cut yourself with it. Don't do it though"
 metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_i3shv"]
@@ -68,7 +78,7 @@ distance_fade_length = 1.0
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("2_gwgrx")
-ItemTypes = Array[ExtResource("3_6t7r3")]([SubResource("Resource_jffny"), SubResource("Resource_66uam")])
+ItemTypes = Array[ExtResource("3_6t7r3")]([SubResource("Resource_jffny"), SubResource("Resource_66uam"), SubResource("Resource_878c0")])
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D/Interaction Area" unique_id=87762390]
 shape = SubResource("SphereShape3D_i3shv")
@@ -81,7 +91,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("5_ygxgu")
-ItemSlotsCount = 2
+ItemSlotsCount = 15
 InvGrid = NodePath("Panel/MarginContainer/GridContainer")
 
 [node name="Panel" type="Panel" parent="CharacterBody3D/Control" unique_id=590015957]
@@ -89,7 +99,7 @@ layout_mode = 0
 offset_left = 38.0
 offset_top = 284.0
 offset_right = 364.0
-offset_bottom = 519.0
+offset_bottom = 487.0
 
 [node name="MarginContainer" type="MarginContainer" parent="CharacterBody3D/Control/Panel" unique_id=1454672879]
 layout_mode = 1
@@ -105,10 +115,9 @@ theme_override_constants/margin_bottom = 5
 
 [node name="GridContainer" type="GridContainer" parent="CharacterBody3D/Control/Panel/MarginContainer" unique_id=1201608301]
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
 theme_override_constants/h_separation = 5
 theme_override_constants/v_separation = 5
+columns = 5
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1126919849]
 
