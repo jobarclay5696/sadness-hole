@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://br2dhxyqr61k"]
 
-[ext_resource type="Script" uid="uid://tqqr6ipc548y" path="res://node_3d.gd" id="1_a202f"]
+[ext_resource type="Script" uid="uid://tqqr6ipc548y" path="res://searchlight.gd" id="1_a202f"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_v0e4t"]
 

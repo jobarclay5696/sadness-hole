@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://cbyy6pnkwrkbd"]
+[gd_scene format=4 uid="uid://cw2ff1b0upbd"]
 
 [ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_v6eg0"]
 [ext_resource type="PackedScene" uid="uid://bqtwqmpj16mrm" path="res://models/layerOneAsset/Hard_Drive.blend" id="2_72byf"]

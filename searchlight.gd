@@ -1,14 +1,14 @@
 extends CharacterBody3D
 
 
-const SPEED = 3.0
+const SPEED = 20.0
 const JUMP_VELOCITY = 4.5
 
-@onready var aggro_range: Area3D = $Aggro_range
+@onready var aggro_range: Area3D = $aggro_range
 @onready var carl: Node3D = get_node("/root/main/crawler carl/CharacterBody3D")
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
+	 #Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	

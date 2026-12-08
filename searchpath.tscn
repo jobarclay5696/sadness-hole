@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bwsdvcj0kr7lk"]
+
+[sub_resource type="Curve3D" id="Curve3D_0dfmq"]
+
+[node name="searchpath" type="Node3D" unique_id=685248506]
+
+[node name="Path3D" type="Path3D" parent="." unique_id=169745159]
+curve = SubResource("Curve3D_0dfmq")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D" unique_id=129934532]
