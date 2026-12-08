@@ -3,12 +3,13 @@
 [ext_resource type="Script" uid="uid://b2q6qq6d300p" path="res://Player.gd" id="1_a202f"]
 [ext_resource type="Script" uid="uid://dgjlkmpdasjdq" path="res://Player/Interaction/PInteractionHandler.gd" id="2_gwgrx"]
 [ext_resource type="Script" uid="uid://dh5ejxifpu271" path="res://Inventory/ItemData.gd" id="3_6t7r3"]
-[ext_resource type="PackedScene" uid="uid://dfjmtl760lt8l" path="res://shop.tscn" id="3_gwgrx"]
+[ext_resource type="PackedScene" uid="uid://dfjmtl760lt8l" path="res://shop/shop.tscn" id="3_gwgrx"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="4_6t7r3"]
 [ext_resource type="Texture2D" uid="uid://rxasuwrgncoh" path="res://Inventory/Screenshot 2026-11-06 at 1.20.26 PM.png" id="4_ygxgu"]
 [ext_resource type="Script" uid="uid://oofcesyv651n" path="res://Inventory/InvHandler.gd" id="5_ygxgu"]
 [ext_resource type="Texture2D" uid="uid://coi2oy5rv6ttq" path="res://Screenshot 2026-11-30 at 1.21.50 PM.png" id="6_878c0"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="7_0kvy3"]
+[ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
 
@@ -122,6 +123,13 @@ columns = 5
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1126919849]
 
 [node name="shop" parent="CanvasLayer" unique_id=681361561 instance=ExtResource("3_gwgrx")]
+
+[node name="Label" type="Label" parent="." unique_id=1509339952]
+offset_left = 1100.0
+offset_right = 1152.0
+offset_bottom = 25.0
+horizontal_alignment = 2
+script = ExtResource("10_0kvy3")
 
 [connection signal="OnItemPickedUp" from="CharacterBody3D/Interaction Area" to="CharacterBody3D/Control" method="PickupItem"]
 [connection signal="body_entered" from="CharacterBody3D/Interaction Area" to="CharacterBody3D/Interaction Area" method="OnObjectEnteredArea"]

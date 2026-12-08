@@ -2,15 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://cd5xmx41ytmmf" path="res://models/cavemart.blend" id="1_nxogm"]
 [ext_resource type="PackedScene" uid="uid://cxp3uenrd87tw" path="res://crawler carl.tscn" id="1_ulcgi"]
-[ext_resource type="Script" uid="uid://dfvdri2i4216q" path="res://shop-area.gd" id="3_5juve"]
+[ext_resource type="Script" uid="uid://dfvdri2i4216q" path="res://shop/shop-area.gd" id="3_5juve"]
 [ext_resource type="PackedScene" uid="uid://tum2an57us6" path="res://models/layerOneAsset/cave1 -col.blend" id="3_3253y"]
 [ext_resource type="PackedScene" uid="uid://bqtwqmpj16mrm" path="res://models/layerOneAsset/Hard_Drive.blend" id="4_u3cyc"]
 [ext_resource type="Script" uid="uid://crgofcx7bgq05" path="res://models/layerOneAsset/pickup.gd" id="5_m7jmp"]
 [ext_resource type="Script" uid="uid://dbhltj56a6nq5" path="res://init_pickup.gd" id="6_y2354"]
 [ext_resource type="Script" uid="uid://ktcixtj4dooe" path="res://node-shop.gd" id="9_5juve"]
+[ext_resource type="PackedScene" uid="uid://cy0ids6q1r7qo" path="res://chimera.tscn" id="9_73fnb"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
-[ext_resource type="PackedScene" uid="uid://cy0ids6q1r7qo" path="res://chimera.tscn" id="9_73fnb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3253y"]
 energy_multiplier = 0.0

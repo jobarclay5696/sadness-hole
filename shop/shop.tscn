@@ -1,15 +1,15 @@
 [gd_scene format=3 uid="uid://dfjmtl760lt8l"]
 
-[ext_resource type="Script" uid="uid://dhqhwhcv012h7" path="res://shop.gd" id="1_e7rdd"]
-[ext_resource type="Script" uid="uid://c28v73kyk50k7" path="res://container.gd" id="2_xqmyw"]
-[ext_resource type="Script" uid="uid://kdicb46x2hak" path="res://shoes.gd" id="3_sw5c6"]
-[ext_resource type="Script" uid="uid://c5gosdvebko40" path="res://riot_shield.gd" id="4_msgp6"]
-[ext_resource type="Script" uid="uid://c1cany60cst7q" path="res://tylenol.gd" id="5_e23gp"]
-[ext_resource type="Script" uid="uid://c7dbx3xthgv5t" path="res://geiger_counter.gd" id="6_rrolr"]
-[ext_resource type="Script" uid="uid://db0yuamqvhdk0" path="res://glock.gd" id="7_gldgk"]
-[ext_resource type="Script" uid="uid://baf1qy1cxe7dj" path="res://bullets.gd" id="8_763b7"]
-[ext_resource type="Script" uid="uid://c3pcxlh5ulwic" path="res://tungsten_cube.gd" id="9_jtxfs"]
-[ext_resource type="Script" uid="uid://nemunc14iktw" path="res://battery.gd" id="10_tuxin"]
+[ext_resource type="Script" uid="uid://dhqhwhcv012h7" path="res://shop/shop.gd" id="1_bv5vx"]
+[ext_resource type="Script" uid="uid://c28v73kyk50k7" path="res://shop/container.gd" id="2_mmyc1"]
+[ext_resource type="Script" uid="uid://kdicb46x2hak" path="res://shop/shoes.gd" id="3_orod7"]
+[ext_resource type="Script" uid="uid://c5gosdvebko40" path="res://shop/riot_shield.gd" id="4_cd0xb"]
+[ext_resource type="Script" uid="uid://c1cany60cst7q" path="res://shop/tylenol.gd" id="5_yrv44"]
+[ext_resource type="Script" uid="uid://c7dbx3xthgv5t" path="res://shop/geiger_counter.gd" id="6_pafut"]
+[ext_resource type="Script" uid="uid://db0yuamqvhdk0" path="res://shop/glock.gd" id="7_hv745"]
+[ext_resource type="Script" uid="uid://baf1qy1cxe7dj" path="res://shop/bullets.gd" id="8_c8ks2"]
+[ext_resource type="Script" uid="uid://c3pcxlh5ulwic" path="res://shop/tungsten_cube.gd" id="9_k6x22"]
+[ext_resource type="Script" uid="uid://nemunc14iktw" path="res://shop/battery.gd" id="10_mtsdc"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_posyd"]
 bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
@@ -17,7 +17,7 @@ bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tdmp3"]
 bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mqjkr"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jfquc"]
 bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
 
 [node name="shop" type="Control" unique_id=681361561]
@@ -31,7 +31,7 @@ offset_right = 253.28796
 offset_bottom = -52.192017
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_e7rdd")
+script = ExtResource("1_bv5vx")
 
 [node name="Control" type="Control" parent="." unique_id=1234343592]
 anchors_preset = 0
@@ -57,7 +57,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Container
 $1,600"
-script = ExtResource("2_xqmyw")
+script = ExtResource("2_mmyc1")
 
 [node name="shoes" type="Button" parent="Control" unique_id=404517813]
 layout_mode = 1
@@ -76,7 +76,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Springy Shoes
 $96"
-script = ExtResource("3_sw5c6")
+script = ExtResource("3_orod7")
 
 [node name="riot_shield" type="Button" parent="Control" unique_id=716197993]
 layout_mode = 1
@@ -95,7 +95,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Riot shield
 $84"
-script = ExtResource("4_msgp6")
+script = ExtResource("4_cd0xb")
 
 [node name="Tylenol" type="Button" parent="Control" unique_id=1781267789]
 layout_mode = 1
@@ -114,7 +114,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Tylenol
 $120"
-script = ExtResource("5_e23gp")
+script = ExtResource("5_yrv44")
 
 [node name="geiger_counter" type="Button" parent="Control" unique_id=56062239]
 layout_mode = 1
@@ -133,7 +133,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Geiger Counter
 $84"
-script = ExtResource("6_rrolr")
+script = ExtResource("6_pafut")
 
 [node name="glock" type="Button" parent="Control" unique_id=1163046922]
 layout_mode = 1
@@ -152,7 +152,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Glock
 $45"
-script = ExtResource("7_gldgk")
+script = ExtResource("7_hv745")
 
 [node name="bullets" type="Button" parent="Control" unique_id=640421130]
 layout_mode = 1
@@ -171,7 +171,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Bullets
 $24"
-script = ExtResource("8_763b7")
+script = ExtResource("8_c8ks2")
 
 [node name="tungsten_cube" type="Button" parent="Control" unique_id=782222663]
 layout_mode = 1
@@ -190,7 +190,7 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_tdmp3")
 text = "Tungsten Cube
 $500"
-script = ExtResource("9_jtxfs")
+script = ExtResource("9_k6x22")
 
 [node name="battery" type="Button" parent="Control" unique_id=1846648373]
 layout_mode = 1
@@ -209,24 +209,15 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_posyd")
 text = "Battery Pack
 $12"
-script = ExtResource("10_tuxin")
-
-[node name="Button" type="Button" parent="Control" unique_id=2001049192]
-layout_mode = 1
-anchors_preset = -1
-offset_left = 1.0
-offset_top = 1.0
-offset_right = 901.0
-offset_bottom = 101.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 24
-theme_override_styles/normal = SubResource("StyleBoxFlat_mqjkr")
-action_mode = 0
-text = "Cave Mart"
+script = ExtResource("10_mtsdc")
 
 [node name="Label" type="Label" parent="Control" unique_id=1209075656]
 layout_mode = 0
 offset_right = 900.0
 offset_bottom = 100.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jfquc")
+text = "Takashop"
 horizontal_alignment = 1
 vertical_alignment = 1
