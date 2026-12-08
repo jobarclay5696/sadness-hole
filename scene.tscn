@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://ktcixtj4dooe" path="res://node-shop.gd" id="9_5juve"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
+[ext_resource type="PackedScene" uid="uid://cy0ids6q1r7qo" path="res://chimera.tscn" id="9_73fnb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3253y"]
 energy_multiplier = 0.0
@@ -164,6 +165,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10198593, 0.26817086, -9.81
 
 [node name="Collectable5" parent="." unique_id=276149395 instance=ExtResource("12_akxrc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09904627, -2.4875562, -28.547615)
+
+[node name="Chimera" parent="." unique_id=511486421 instance=ExtResource("9_73fnb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5159249, -7.2402587)
 
 [connection signal="body_entered" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_entered"]
 [connection signal="body_exited" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_exited"]
