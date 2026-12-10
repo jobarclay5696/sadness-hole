@@ -16,3 +16,4 @@ func _on_pressed():
 	
 	else:
 		print("damn you are broke")
+		

@@ -2,7 +2,7 @@ extends Area3D
 @onready var prompt: Label3D = $Label3D 
 signal item_collected
 var player_nearby: bool = false
-var hardcodingfunny: int = -1
+var hardcodingfunny: int = -2
 func _ready() -> void:
 	print("ready")
 	
@@ -11,9 +11,10 @@ func _ready() -> void:
 		
 
 func _process(_delta: float) -> void:
-	#if hardcodingfunny <= 0:
-		#player_nearby = false
-		#prompt.hide()
+	if hardcodingfunny <= 0:
+		#print(player_nearby)
+		player_nearby = false
+		
 		
 	if player_nearby == true and Input.is_action_just_pressed("use"):
 		print("gabagoo")

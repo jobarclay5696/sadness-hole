@@ -10,9 +10,10 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 	
-func _on_pressed():
-	if Global.money > 1600:
-		Global.money -= 1600
+func _on_pressed()-> void:
+	print("i see you")
+	if Global.money > 1600.0:
+		Global.money -= 1600.0
 		print(Global.money)
 	else:
 		print("damn you are broke")
