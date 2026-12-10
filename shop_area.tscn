@@ -1,15 +1,24 @@
 [gd_scene format=3 uid="uid://daqdvvo53mntu"]
 
+[ext_resource type="Script" uid="uid://bf1a72y0kx2kg" path="res://shop_area.gd" id="1_xehpp"]
+[ext_resource type="Script" uid="uid://t2ybjc3nj1c4" path="res://area_3d_shop.gd" id="2_7mmkt"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_mqjkr"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_posyd"]
 
 [node name="shop_area" type="Node3D" unique_id=1356179218]
+script = ExtResource("1_xehpp")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=770799587]
+[node name="Area3D_shop" type="Area3D" parent="." unique_id=770799587]
+script = ExtResource("2_7mmkt")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D" unique_id=935267126]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D_shop" unique_id=935267126]
 mesh = SubResource("BoxMesh_mqjkr")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1965505696]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D_shop" unique_id=1965505696]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
 shape = SubResource("BoxShape3D_posyd")
+
+[connection signal="body_entered" from="Area3D_shop" to="Area3D_shop" method="_on_body_entered"]
+[connection signal="body_exited" from="Area3D_shop" to="Area3D_shop" method="_on_body_exited"]

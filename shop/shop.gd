@@ -6,13 +6,20 @@ extends Control
 func _ready() -> void:
 	pass # Replace with function body.
 
-func _input(event):
-	if event.is_action_pressed("open"):
-		print("something")
-		visible = !visible
-		#get_tree().change_scene_to_file("res://main_menu.tscn")
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if Global.shop_visible == true:
+		visible = true
+	else: 
+		visible = false
+	
+	if visible:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+		
+	else:
+		pass
+		#Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		

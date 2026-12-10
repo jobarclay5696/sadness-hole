@@ -13,11 +13,7 @@ const JUMP_VELOCITY = 4.5
 @onready var collision_shape_3d: CollisionShape3D = $CollisionShape3D
 @onready var flashlight: SpotLight3D = $Neck/Camera3D/SpotLight3D
 
-var health = 20
-
 var damage = 5
-
-var is_alive = true
 
 var sprint = false
 var crouch = false
@@ -80,13 +76,13 @@ func _input(event):
 		collision_shape_3d.set_deferred("shape", stand)
 		collision_shape_3d.set_deferred("rotation", rotated)
 		
-	if event.is_action_pressed("normal"):
+	#if event.is_action_pressed("normal"):
 		#Vector3(0, 0, 0)
-		camera.rotation.x = 0
-		camera.rotation.y = 0
-		camera.rotation.y = 0
-		camera.rotation.z = 0
-		print("let me guess, it didnt work")
+		#camera.rotation.x = 0
+		#camera.rotation.y = 0
+		#camera.rotation.y = 0
+		#camera.rotation.z = 0
+		#print("let me guess, it didnt work")
 		
 	if event.is_action_pressed("flashlight"):
 		if flashlight.light_energy == 8.0:

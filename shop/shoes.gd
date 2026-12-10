@@ -9,3 +9,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+	
+func _on_pressed():
+	if Global.money > 96:
+		Global.money -= 96
+	
+	else:
+		print("damn you are broke")

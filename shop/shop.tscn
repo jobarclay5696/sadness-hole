@@ -21,7 +21,6 @@ bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
 bg_color = Color(0.92156863, 0.92156863, 0.92156863, 0.84313726)
 
 [node name="shop" type="Control" unique_id=681361561]
-visible = false
 layout_mode = 3
 anchor_top = -0.002
 anchor_right = 0.781
