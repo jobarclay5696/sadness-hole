@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bakr2v8xnwxng"]
+
+[ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_ocu5s"]
+[ext_resource type="ArrayMesh" uid="uid://do1w1vohnjl43" path="res://models/layerOneAsset/Hard_Drive_Cube.res" id="2_3edkc"]
+[ext_resource type="ArrayMesh" uid="uid://rypl6x81mcrs" path="res://models/layerOneAsset/scrap/scrap2.tres" id="3_77yj3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opekx"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6wui1"]
+size = Vector3(0.55145264, 0.5829773, 0.20483875)
+
+[node name="Collectable" type="RigidBody3D" unique_id=544349164]
+collision_layer = 2
+collision_mask = 3
+mass = 23.599
+script = ExtResource("1_ocu5s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1690907425]
+transform = Transform3D(0.26538306, 0, 0, 0, 0.26538306, 0, 0, 0, 0.03607958, 0, 0.061170876, 0)
+mesh = ExtResource("2_3edkc")
+
+[node name="outline" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1484424737]
+transform = Transform3D(0.7391712, 0, 0, 0, 0.9114307, 0, 0, 0, 0.16508824, -0.2671767, 0, 0)
+visible = false
+mesh = ExtResource("3_77yj3")
+surface_material_override/0 = SubResource("StandardMaterial3D_opekx")
+
+[node name="Label" type="Label" parent="MeshInstance3D" unique_id=1312934641]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -24.5
+offset_right = 38.0
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.45452422, 0.45452428, 0.45452422, 1)
+text = "[E] Collect"
+horizontal_alignment = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=30521782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018096924, 0.07258606, -0.036106586)
+shape = SubResource("BoxShape3D_6wui1")

@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
 [ext_resource type="PackedScene" uid="uid://bsrlg500ggl2n" path="res://models/layerOneAsset/paperlog.tscn" id="12_gu47o"]
+[ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="13_akxrc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3253y"]
 energy_multiplier = 0.0
@@ -172,6 +173,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5159249, -7.2402587)
 
 [node name="Collectable6" parent="." unique_id=913742318 instance=ExtResource("12_gu47o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.283312, 1.639163, -15.934759)
+
+[node name="Collectable7" parent="." unique_id=2133991813 instance=ExtResource("13_akxrc")]
+transform = Transform3D(0.255607, 0, 0, 0, 0.0009801993, -0.25560513, 0, 0.25560513, 0.0009801993, -18.843412, 1.3765882, -16.979832)
 
 [connection signal="body_entered" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_entered"]
 [connection signal="body_exited" from="Hard_Drive/Area3D" to="Hard_Drive/Area3D" method="_on_body_exited"]

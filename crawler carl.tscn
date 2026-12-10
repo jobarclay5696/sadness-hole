@@ -9,9 +9,10 @@
 [ext_resource type="Script" uid="uid://oofcesyv651n" path="res://Inventory/InvHandler.gd" id="5_ygxgu"]
 [ext_resource type="Texture2D" uid="uid://coi2oy5rv6ttq" path="res://Screenshot 2026-11-30 at 1.21.50 PM.png" id="6_878c0"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="7_0kvy3"]
-[ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
-[ext_resource type="Texture2D" uid="uid://d0qyavq16g5w7" path="res://models/layerOneAsset/Screenshot 2026-12-08 at 1.39.19 PM.png" id="8_66uam"]
 [ext_resource type="PackedScene" uid="uid://bsrlg500ggl2n" path="res://models/layerOneAsset/paperlog.tscn" id="8_0kvy3"]
+[ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="8_6toaj"]
+[ext_resource type="Texture2D" uid="uid://d0qyavq16g5w7" path="res://models/layerOneAsset/Screenshot 2026-12-08 at 1.39.19 PM.png" id="8_66uam"]
+[ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
 
@@ -35,9 +36,15 @@ Value = 5
 Description = "Don't cut yourself"
 metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ouljy"]
+load_path = "res://.godot/imported/Screenshot 2026-12-10 at 1.05.12 PM.png-1081becdf23008454f679ea7c9063361.s3tc.ctex"
+
 [sub_resource type="Resource" id="Resource_878c0"]
 script = ExtResource("3_6t7r3")
 ItemName = "Hard Drive"
+Icon = SubResource("CompressedTexture2D_ouljy")
+ItemModelPrefab = ExtResource("8_6toaj")
+Value = 25
 Description = "Water damaged.. You could probably cut yourself with it. Don't do it though"
 metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
