@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bsrlg500ggl2n"]
+
+[ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_nvxiq"]
+[ext_resource type="ArrayMesh" uid="uid://dnkl5x2dunnhl" path="res://models/papermesh1.tres" id="2_huwbt"]
+[ext_resource type="ArrayMesh" uid="uid://rypl6x81mcrs" path="res://models/layerOneAsset/scrap/scrap2.tres" id="3_efdfh"]
+
+[sub_resource type="Skin" id="Skin_huwbt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jcd5p"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_huwbt"]
+size = Vector3(0.57218933, 0.15381527, 0.6949253)
+
+[node name="Collectable" type="RigidBody3D" unique_id=544349164]
+collision_layer = 2
+collision_mask = 3
+mass = 23.599
+script = ExtResource("1_nvxiq")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=161558053]
+transform = Transform3D(0.14861451, -1.2992291e-08, -1.29922935e-08, 1.00230775e-10, 1.16002585e-08, 0.0011464949, -2.3200522e-08, -0.26538295, 5.0114878e-11, 0.012175947, 0.03727697, 1.00229526e-10)
+text = "Joney Log"
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2106338543]
+transform = Transform3D(0.23670298, 0, 0, 0, 0.022117138, 0, 0, 0, 0.2084501, 0, 0, 0)
+mesh = ExtResource("2_huwbt")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1762803315]
+transform = Transform3D(0.14861451, 0, 0, 0, -1.1600261e-08, -0.0011464949, 0, 0.26538303, -5.011488e-11, 0.012175947, 0.03500688, 0)
+mesh = ExtResource("2_huwbt")
+
+[node name="outline" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1785097494]
+transform = Transform3D(0.9811365, 0, 0, 0, 0.9999997, 4.1633363e-17, 0, 2.728484e-12, 1, -0.35748082, 0, 0)
+visible = false
+mesh = ExtResource("3_efdfh")
+skin = SubResource("Skin_huwbt")
+surface_material_override/0 = SubResource("StandardMaterial3D_jcd5p")
+
+[node name="Label" type="Label" parent="MeshInstance3D" unique_id=1030918523]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -24.5
+offset_right = 38.0
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.45452422, 0.45452428, 0.45452422, 1)
+text = "[E] Collect"
+horizontal_alignment = 1
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=2107581153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007820129, -0.0015273094, -0.022086143)
+shape = SubResource("BoxShape3D_huwbt")
