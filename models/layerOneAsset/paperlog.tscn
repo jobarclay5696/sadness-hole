@@ -33,11 +33,13 @@ mesh = ExtResource("2_huwbt")
 
 [node name="outline" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1785097494]
 transform = Transform3D(0.9811365, 0, 0, 0, 0.9999997, 4.1633363e-17, 0, 2.728484e-12, 1, -0.35748082, 0, 0)
+visible = false
 mesh = ExtResource("3_efdfh")
 skin = SubResource("Skin_huwbt")
 surface_material_override/0 = SubResource("StandardMaterial3D_jcd5p")
 
 [node name="Label" type="Label" parent="MeshInstance3D" unique_id=1030918523]
+visible = false
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
