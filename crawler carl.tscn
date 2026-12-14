@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="8_6toaj"]
 [ext_resource type="Texture2D" uid="uid://d0qyavq16g5w7" path="res://models/layerOneAsset/Screenshot 2026-12-08 at 1.39.19 PM.png" id="8_66uam"]
 [ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
+[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="12_2y1mn"]
+[ext_resource type="Texture2D" uid="uid://c8yo1xglmohts" path="res://PC.png" id="11_towgf"]
 [ext_resource type="Script" uid="uid://l1ww3p0w6v1w" path="res://health.gd" id="14_ouljy"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
@@ -42,7 +44,7 @@ load_path = "res://.godot/imported/Screenshot 2026-12-10 at 1.05.12 PM.png-108
 
 [sub_resource type="Resource" id="Resource_878c0"]
 script = ExtResource("3_6t7r3")
-ItemName = "Hard Drive"
+ItemName = "HardDrive"
 Icon = SubResource("CompressedTexture2D_ouljy")
 ItemModelPrefab = ExtResource("8_6toaj")
 Value = 25
@@ -51,11 +53,20 @@ metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
 [sub_resource type="Resource" id="Resource_5c1cw"]
 script = ExtResource("3_6t7r3")
-ItemName = "Paper Log"
+ItemName = "PaperLog"
 Icon = ExtResource("8_66uam")
 ItemModelPrefab = ExtResource("8_0kvy3")
 Value = 40
 Description = "Don't papercut yourself"
+metadata/_custom_type_script = "uid://dh5ejxifpu271"
+
+[sub_resource type="Resource" id="Resource_u7rvs"]
+script = ExtResource("3_6t7r3")
+ItemName = "Laptop"
+Icon = ExtResource("11_towgf")
+ItemModelPrefab = ExtResource("12_2y1mn")
+Value = 250
+Description = "The edges are sharp. Don't cut yourself."
 metadata/_custom_type_script = "uid://dh5ejxifpu271"
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_i3shv"]
@@ -80,17 +91,27 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="CharacterBody3D/Neck/Camera3D" unique_id=1992716406]
 transform = Transform3D(1, 0, 6.3573026e-08, 0, 1, 0, -6.3573026e-08, 0, 1, -1.681197e-08, 0.032174528, 0.19230652)
-light_color = Color(1, 1, 0.84313726, 1)
-light_energy = 8.0
+light_color = Color(0.99999994, 0.993185, 0.84492457, 1)
+light_indirect_energy = 0.0
+light_volumetric_fog_energy = 0.0
+light_specular = 0.0
 shadow_enabled = true
-spot_range = 40.0
-spot_angle = 40.0
+shadow_bias = 2.375
+distance_fade_enabled = true
+distance_fade_begin = 0.0
+distance_fade_shadow = 2.0
+distance_fade_length = 1.0
+spot_range = 15.387
+spot_attenuation = 0.0
+spot_angle = 48.81
+spot_angle_attenuation = 1.414212
 
 [node name="OmniLight3D" type="OmniLight3D" parent="CharacterBody3D" unique_id=512337180]
-light_color = Color(1, 1, 0.84313726, 1)
+light_color = Color(0.96827024, 0.99190825, 0.9999998, 1)
+light_energy = 0.2
 shadow_enabled = true
 distance_fade_enabled = true
-distance_fade_begin = 1.0
+distance_fade_begin = 0.0
 distance_fade_shadow = 1.0
 distance_fade_length = 1.0
 
@@ -98,7 +119,7 @@ distance_fade_length = 1.0
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("2_gwgrx")
-ItemTypes = Array[ExtResource("3_6t7r3")]([SubResource("Resource_jffny"), SubResource("Resource_66uam"), SubResource("Resource_878c0"), SubResource("Resource_5c1cw")])
+ItemTypes = Array[ExtResource("3_6t7r3")]([SubResource("Resource_jffny"), SubResource("Resource_66uam"), SubResource("Resource_878c0"), SubResource("Resource_5c1cw"), SubResource("Resource_u7rvs")])
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D/Interaction Area" unique_id=87762390]
 shape = SubResource("SphereShape3D_i3shv")

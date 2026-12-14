@@ -85,10 +85,10 @@ func _input(event):
 		#print("let me guess, it didnt work")
 		
 	if event.is_action_pressed("flashlight"):
-		if flashlight.light_energy == 8.0:
+		if flashlight.light_energy == 1.0:
 			flashlight.light_energy = 0
 		else:
-			flashlight.light_energy = 8.0
+			flashlight.light_energy = 1.0
 		
 		
 	#if event.is_action_pressed("attack"):
