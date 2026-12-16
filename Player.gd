@@ -94,6 +94,19 @@ func _input(event):
 	#if event.is_action_pressed("attack"):
 		#shop.visible = false
 		
+		
+func _process(delta: float) -> void:
+	if Global.carl_health <= 0.0:
+		Global.carl_health = 20.0
+		global_position.x = 0
+		global_position.y = 1.0
+		global_position.z = 0
+	Global.carl_x = global_position.x
+	Global.carl_y = global_position.y
+	Global.carl_z = global_position.z
+	
+	
+	
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)

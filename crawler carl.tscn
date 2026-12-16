@@ -13,8 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="8_6toaj"]
 [ext_resource type="Texture2D" uid="uid://d0qyavq16g5w7" path="res://models/layerOneAsset/Screenshot 2026-12-08 at 1.39.19 PM.png" id="8_66uam"]
 [ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
-[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="12_2y1mn"]
 [ext_resource type="Texture2D" uid="uid://c8yo1xglmohts" path="res://PC.png" id="11_towgf"]
+[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="12_2y1mn"]
 [ext_resource type="Script" uid="uid://l1ww3p0w6v1w" path="res://health.gd" id="14_ouljy"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
@@ -162,7 +162,7 @@ columns = 5
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1126919849]
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1509339952]
+[node name="money" type="Label" parent="CanvasLayer" unique_id=1509339952]
 offset_left = 1027.0
 offset_right = 1152.0
 offset_bottom = 25.0
@@ -172,11 +172,13 @@ script = ExtResource("10_0kvy3")
 [node name="shop" parent="CanvasLayer" unique_id=681361561 instance=ExtResource("3_gwgrx")]
 visible = false
 
-[node name="Label2" type="Label" parent="CanvasLayer" unique_id=1083081411]
-offset_left = 868.0
-offset_top = 616.0
-offset_right = 944.0
+[node name="health" type="Label" parent="CanvasLayer" unique_id=1083081411]
+offset_left = 1019.0
+offset_top = 592.0
+offset_right = 1152.0
 offset_bottom = 646.0
+horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("14_ouljy")
 
 [connection signal="OnItemPickedUp" from="CharacterBody3D/Interaction Area" to="CharacterBody3D/Control" method="PickupItem"]
