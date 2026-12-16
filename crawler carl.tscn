@@ -13,8 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="8_6toaj"]
 [ext_resource type="Texture2D" uid="uid://d0qyavq16g5w7" path="res://models/layerOneAsset/Screenshot 2026-12-08 at 1.39.19 PM.png" id="8_66uam"]
 [ext_resource type="Script" uid="uid://dcaico8ohd0hb" path="res://money.gd" id="10_0kvy3"]
-[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="12_2y1mn"]
 [ext_resource type="Texture2D" uid="uid://c8yo1xglmohts" path="res://PC.png" id="11_towgf"]
+[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="12_2y1mn"]
 [ext_resource type="Script" uid="uid://l1ww3p0w6v1w" path="res://health.gd" id="14_ouljy"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
@@ -92,6 +92,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0
 [node name="SpotLight3D" type="SpotLight3D" parent="CharacterBody3D/Neck/Camera3D" unique_id=1992716406]
 transform = Transform3D(1, 0, 6.3573026e-08, 0, 1, 0, -6.3573026e-08, 0, 1, -1.681197e-08, 0.032174528, 0.19230652)
 light_color = Color(0.99999994, 0.993185, 0.84492457, 1)
+light_energy = 0.0
 light_indirect_energy = 0.0
 light_volumetric_fog_energy = 0.0
 light_specular = 0.0
