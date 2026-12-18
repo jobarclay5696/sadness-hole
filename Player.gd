@@ -3,6 +3,7 @@ extends CharacterBody3D
 
 var SPEED = 5.0
 const JUMP_VELOCITY = 4.5
+@onready var line_of_sight: RayCast3D = $Neck/Camera3D/RayCast3D
 
 @onready var neck: Node3D = $Neck
 
@@ -20,12 +21,16 @@ var crouch = false
 var crawl = false
 
 func _ready():
-	print(global_position.y)
+	#print(global_position.y)
+	pass
 	
 
 func _input(event):
 	if event.is_action_pressed("attack"):
-		print("attack")
+		#print("attack")
+		if Global.attack_ready == true and Global.carl_line_of_sight == "Chimera":
+			Global.chimera_health -= 1
+			print(Global.chimera_health)
 		
 		#shop.visible = !shop.visible
 		
@@ -34,13 +39,22 @@ func _input(event):
 		print("use")
 		
 	if event.is_action_pressed("sprint")and crawl == false and crouch == false:
+		print(crawl)
+		print(crouch)
+		print(sprint)
 		sprint = true
 		SPEED = 10.0
 	if event.is_action_released("sprint"):
+		print(crawl)
+		print(crouch)
+		print(sprint)
 		sprint = false
 		SPEED = 5.0
 	
 	if event.is_action_pressed("crouch") and crawl == false and sprint == false:
+		#print(crawl)
+		#print(crouch)
+		#print(sprint)
 		crouch = true
 		SPEED = 3
 		var crouched = CapsuleShape3D.new()
@@ -48,6 +62,9 @@ func _input(event):
 		crouched.height = 1.0
 		collision_shape_3d.set_deferred("shape", crouched)
 	if event.is_action_released("crouch"):
+		#print(crawl)
+		#print(crouch)
+		#print(sprint)
 		crouch = false
 		SPEED = 5
 		var stand = CapsuleShape3D.new()
@@ -56,6 +73,9 @@ func _input(event):
 		collision_shape_3d.set_deferred("shape", stand)
 		
 	if event.is_action_pressed("crawl") and crouch == false and sprint == false:
+		#print(crawl)
+		#print(crouch)
+		#print(sprint)
 		crawl = true
 		SPEED = 1.5
 		var target_rotation = Vector3(0, 0, deg_to_rad(90))
@@ -65,7 +85,10 @@ func _input(event):
 		collision_shape_3d.set_deferred("shape", crouched)
 		collision_shape_3d.set_deferred("rotation", target_rotation)
 		
-	if event.is_action_released("crawl") and is_on_floor() and crawl == false and crouch == false:
+	if event.is_action_released("crawl") and is_on_floor():
+		#print(crawl)
+		#print(crouch)
+		#print(sprint)
 		crawl = false
 		SPEED = 5
 		var rotated = Vector3(0, 0, deg_to_rad(0))

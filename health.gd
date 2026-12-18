@@ -43,10 +43,14 @@ func _process(delta: float):
 		
 	attack_timer -=1
 	if x == true and z == true: # and y == true:
+		print(Global.close)
+		Global.close = true
 		if attack_timer <= 0.0:
-			Global.carl_health -= 4
+			Global.carl_health = 4.0
 			#Global.carl_health = 20.0
 			attack_timer = 180.0
-
+	else:
+		print(Global.close)
+		Global.close = false
 	#print("still running")
 	

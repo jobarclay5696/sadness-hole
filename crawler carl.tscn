@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b2q6qq6d300p" path="res://Player.gd" id="1_a202f"]
 [ext_resource type="Script" uid="uid://dgjlkmpdasjdq" path="res://Player/Interaction/PInteractionHandler.gd" id="2_gwgrx"]
+[ext_resource type="Script" uid="uid://6knuafw1qfwr" path="res://carl_sight.gd" id="2_md0c6"]
 [ext_resource type="Script" uid="uid://dh5ejxifpu271" path="res://Inventory/ItemData.gd" id="3_6t7r3"]
 [ext_resource type="PackedScene" uid="uid://dfjmtl760lt8l" path="res://shop/shop.tscn" id="3_gwgrx"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="4_6t7r3"]
@@ -88,6 +89,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65044105, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Neck" unique_id=404650043]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="CharacterBody3D/Neck/Camera3D" unique_id=886786661]
+transform = Transform3D(-1.2167393, 1.2167393, 2.4574564, 2.1213202, 2.1213202, 0, -1.7376841, 1.7376841, -1.7207291, 0, -0.15044105, 0)
+target_position = Vector3(1, -1, 1)
+script = ExtResource("2_md0c6")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="CharacterBody3D/Neck/Camera3D" unique_id=1992716406]
 transform = Transform3D(1, 0, 6.3573026e-08, 0, 1, 0, -6.3573026e-08, 0, 1, -1.681197e-08, 0.032174528, 0.19230652)

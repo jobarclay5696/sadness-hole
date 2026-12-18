@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://daqdvvo53mntu" path="res://shop_area.tscn" id="10_5juve"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
-[ext_resource type="PackedScene" uid="uid://bsrlg500ggl2n" path="res://models/layerOneAsset/paperlog.tscn" id="12_gu47o"]
 [ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="13_akxrc"]
 [ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="14_gu47o"]
 
