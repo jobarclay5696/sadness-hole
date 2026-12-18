@@ -3,12 +3,17 @@
 [ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_nvxiq"]
 [ext_resource type="ArrayMesh" uid="uid://dnkl5x2dunnhl" path="res://models/papermesh1.tres" id="2_huwbt"]
 [ext_resource type="ArrayMesh" uid="uid://rypl6x81mcrs" path="res://models/layerOneAsset/scrap/scrap2.tres" id="3_efdfh"]
+[ext_resource type="Shader" uid="uid://dfya6svhggtpg" path="res://models/layerOneAsset/scrapo.gdshader" id="4_y84a5"]
 
 [sub_resource type="Skin" id="Skin_huwbt"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jcd5p"]
 emission_enabled = true
 emission = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mlc2d"]
+shader = ExtResource("4_y84a5")
+shader_parameter/threshold = 0.5
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_huwbt"]
 size = Vector3(0.57218933, 0.15381527, 0.6949253)
@@ -38,8 +43,9 @@ mesh = ExtResource("3_efdfh")
 skin = SubResource("Skin_huwbt")
 surface_material_override/0 = SubResource("StandardMaterial3D_jcd5p")
 
-[node name="Label" type="Label" parent="MeshInstance3D" unique_id=1030918523]
+[node name="Label2" type="Label" parent="MeshInstance3D" unique_id=1960785204]
 visible = false
+material = SubResource("ShaderMaterial_mlc2d")
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5

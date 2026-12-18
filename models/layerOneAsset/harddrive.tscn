@@ -3,10 +3,15 @@
 [ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_ocu5s"]
 [ext_resource type="ArrayMesh" uid="uid://do1w1vohnjl43" path="res://models/layerOneAsset/Hard_Drive_Cube.res" id="2_3edkc"]
 [ext_resource type="ArrayMesh" uid="uid://rypl6x81mcrs" path="res://models/layerOneAsset/scrap/scrap2.tres" id="3_77yj3"]
+[ext_resource type="Shader" uid="uid://dfya6svhggtpg" path="res://models/layerOneAsset/scrapo.gdshader" id="4_xvrq3"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opekx"]
 emission_enabled = true
 emission = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i4i03"]
+shader = ExtResource("4_xvrq3")
+shader_parameter/threshold = 0.5
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6wui1"]
 size = Vector3(0.55145264, 0.5829773, 0.20483875)
@@ -27,8 +32,9 @@ visible = false
 mesh = ExtResource("3_77yj3")
 surface_material_override/0 = SubResource("StandardMaterial3D_opekx")
 
-[node name="Label" type="Label" parent="MeshInstance3D" unique_id=1312934641]
+[node name="Label" type="Label" parent="MeshInstance3D" unique_id=1125945239]
 visible = false
+material = SubResource("ShaderMaterial_i4i03")
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
