@@ -10,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://daqdvvo53mntu" path="res://shop_area.tscn" id="10_5juve"]
 [ext_resource type="PackedScene" uid="uid://n4gieia6nrhw" path="res://Inventory/dead_rat.tscn" id="12_5c1cw"]
 [ext_resource type="PackedScene" uid="uid://bxel8ykvrcs7j" path="res://models/layerOneAsset/scrapo.tscn" id="12_akxrc"]
+[ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://models/layerOneAsset/harddrive.tscn" id="13_akxrc"]
+[ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://models/layerOneAsset/laptop.tscn" id="14_gu47o"]
 [ext_resource type="PackedScene" uid="uid://bakr2v8xnwxng" path="res://harddrive.tscn" id="13_akxrc"]
 [ext_resource type="PackedScene" uid="uid://crtr2nfgmi67j" path="res://laptop.tscn" id="14_gu47o"]
 
@@ -47,8 +49,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.001278, -0.27636722, -15.
 
 [node name="AreaLight3D" type="AreaLight3D" parent="cavemart" unique_id=147103121]
 transform = Transform3D(1, 0, 0, 0, 0.049070388, 0.99879533, 0, -0.99879533, 0.049070388, -0.47000504, 4.07088, 0.63623714)
-light_energy = 11.139
+light_energy = 10.244
 light_specular = 0.0
+light_bake_mode = 1
+distance_fade_begin = 0.0
 area_attenuation = 0.0
 area_size = Vector2(10, 10)
 

@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://vihahcjttrwl"]
+
+[ext_resource type="Script" uid="uid://k4iirfgdjxs" path="res://introcut.gd" id="1_lejuk"]
+[ext_resource type="PackedScene" uid="uid://c8m6uwkdlwdq" path="res://disabledcarl.tscn" id="1_wyqfi"]
+[ext_resource type="PackedScene" uid="uid://cd5xmx41ytmmf" path="res://models/cavemart.blend" id="2_lejuk"]
+[ext_resource type="PackedScene" uid="uid://bl6dabuysd8j4" path="res://slotmachineprefab.tscn" id="4_0cch0"]
+
+[sub_resource type="Animation" id="Animation_lejuk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cavemart/AreaLight3D2:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("cavemart/AreaLight3D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("cavemart/AreaLight3D:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_0cch0"]
+resource_name = "light on"
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cavemart/AreaLight3D2:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("cavemart/AreaLight3D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("cavemart/AreaLight3D:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(3, -0.25, 0, 0.13333334, 1.8054209, 0, -0.5, -1.3368752, 0, 0),
+"times": PackedFloat32Array(0, 0.7)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2ri5j"]
+_data = {
+&"RESET": SubResource("Animation_lejuk"),
+&"light on": SubResource("Animation_0cch0")
+}
+
+[sub_resource type="Environment" id="Environment_i3shv"]
+background_mode = 1
+ambient_light_energy = 0.0
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_jffny"]
+auto_exposure_enabled = true
+dof_blur_far_enabled = true
+dof_blur_far_distance = 2.77
+dof_blur_far_transition = 11.95
+dof_blur_near_distance = 3.7
+dof_blur_near_transition = 7.0
+dof_blur_amount = 1.0
+auto_exposure_max_sensitivity = 1415.4
+
+[sub_resource type="Gradient" id="Gradient_0cch0"]
+colors = PackedColorArray(0.37621722, 0.29857334, 0.26935843, 1, 0.37732092, 0.26390788, 0.1868549, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0fvfr"]
+gradient = SubResource("Gradient_0cch0")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pqong"]
+texture = SubResource("GradientTexture2D_0fvfr")
+
+[sub_resource type="Theme" id="Theme_jffny"]
+Panel/styles/panel = SubResource("StyleBoxTexture_pqong")
+
+[node name="Node3D" type="Node3D" unique_id=1816018982]
+script = ExtResource("1_lejuk")
+
+[node name="crawler carl" parent="." unique_id=1522524984 instance=ExtResource("1_wyqfi")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 1.0790313, 0)
+
+[node name="cavemart" parent="." unique_id=1227002043 instance=ExtResource("2_lejuk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9042797, -0.27636722, -0.16400087)
+
+[node name="AreaLight3D" type="AreaLight3D" parent="cavemart" unique_id=1299601028]
+transform = Transform3D(-0.2695698, 0.0019371079, 0.96297884, 0.96298075, 0.0005422598, 0.2695692, 0, 0.999998, -0.0020115748, 4.637994, 2.769538, 0.54921234)
+visible = false
+light_color = Color(0.6280292, 0.53737247, 0.6009752, 1)
+light_energy = 0.0
+light_specular = 0.0
+light_bake_mode = 1
+distance_fade_begin = 0.0
+area_attenuation = 0.0
+area_size = Vector2(10, 10)
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="cavemart" unique_id=818227796]
+transform = Transform3D(1, 0, 0, 0, 0.014728859, -0.9998915, 0, 0.9998915, 0.014728859, -0.47000504, 0.23740771, 0.63623714)
+visible = false
+light_color = Color(0.33611786, 0.42533085, 1, 1)
+light_energy = 11.139
+light_specular = 0.0
+area_attenuation = 0.0
+area_size = Vector2(10, 10)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1011518070]
+libraries/ = SubResource("AnimationLibrary_2ri5j")
+autoplay = &"light on"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=109471836]
+environment = SubResource("Environment_i3shv")
+camera_attributes = SubResource("CameraAttributesPractical_jffny")
+
+[node name="Node3D" parent="." unique_id=2076604723 instance=ExtResource("4_0cch0")]
+transform = Transform3D(-5.2453668e-08, 0, 1.2, 0, 1.2, 0, -1.2, 0, -5.2453668e-08, -1.2100571, 0.6981826, -0.07557684)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1736933247]
+
+[node name="Dialogue" type="Control" parent="UI" unique_id=1985732538]
+layout_mode = 3
+anchor_top = 0.667
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_jffny")
+
+[node name="Box" type="Panel" parent="UI/Dialogue" unique_id=1393612622]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Dialogue" unique_id=837318139]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Speaker" type="Label" parent="UI/Dialogue/VBoxContainer" unique_id=292248761]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="UI/Dialogue/VBoxContainer" unique_id=1254638508]
+layout_mode = 2

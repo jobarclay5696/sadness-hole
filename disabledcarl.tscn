@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c8m6uwkdlwdq"]
+
+[ext_resource type="Script" uid="uid://bamxn52jx1jev" path="res://disabledcarl.gd" id="1_rpkks"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mqjkr"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mqjkr"]
+
+[node name="crawler carl" type="Node3D" unique_id=1522524984]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=906270684]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1906750848]
+mesh = SubResource("CapsuleMesh_mqjkr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1705100996]
+shape = SubResource("CapsuleShape3D_mqjkr")
+
+[node name="Neck" type="Node3D" parent="CharacterBody3D" unique_id=378135981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65044105, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Neck" unique_id=404650043]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+script = ExtResource("1_rpkks")

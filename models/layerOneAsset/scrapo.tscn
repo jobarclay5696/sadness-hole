@@ -2,10 +2,15 @@
 
 [ext_resource type="Script" uid="uid://lux8snpp4nrh" path="res://Inventory/InteractableItem.gd" id="1_qax1e"]
 [ext_resource type="ArrayMesh" uid="uid://rypl6x81mcrs" path="res://models/layerOneAsset/scrap/scrap2.tres" id="2_206tk"]
+[ext_resource type="Shader" uid="uid://dfya6svhggtpg" path="res://models/layerOneAsset/scrapo.gdshader" id="3_5wb1j"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opekx"]
 emission_enabled = true
 emission = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0cch0"]
+shader = ExtResource("3_5wb1j")
+shader_parameter/threshold = 0.5
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6wui1"]
 size = Vector3(0.71972656, 0.5829773, 0.768631)
@@ -27,6 +32,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_opekx")
 
 [node name="Label" type="Label" parent="MeshInstance3D" unique_id=1312934641]
 visible = false
+material = SubResource("ShaderMaterial_0cch0")
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
